@@ -1,0 +1,449 @@
+{
+  "metadades": {
+    "tema": "L'Edat Antiga",
+    "curs": "4t de Primària",
+    "idioma": "català"
+  },
+  "preguntes": [
+    {
+      "id": 1,
+      "tipus": "test",
+      "pregunta": "Quan va començar l'Edat Antiga aproximadament?",
+      "opcions": ["1000 aC", "3300 aC", "476 dC", "753 aC"],
+      "correcta": 1,
+      "referencia": "L'Edat Antiga va començar aproximadament al 3300 aC, quan els sumeris de Mesopotàmia van inventar el primer sistema d'escriptura."
+    },
+    {
+      "id": 2,
+      "tipus": "test",
+      "pregunta": "Quan va acabar l'Edat Antiga?",
+      "opcions": ["476 dC", "3300 aC", "753 aC", "1000 dC"],
+      "correcta": 0,
+      "referencia": "L'Edat Antiga va acabar al 476 dC, amb la caiguda de l'Imperi Romà d'Occident."
+    },
+    {
+      "id": 3,
+      "tipus": "test",
+      "pregunta": "Quina gran invenció marca l'inici de l'Edat Antiga?",
+      "opcions": ["La roda", "La impremta", "L'escriptura", "El telescopi"],
+      "correcta": 2,
+      "referencia": "L'Edat Antiga comença amb la invenció del primer sistema d'escriptura, per part dels sumeris de Mesopotàmia."
+    },
+    {
+      "id": 4,
+      "tipus": "test",
+      "pregunta": "Quin poble va inventar el primer sistema d'escriptura?",
+      "opcions": ["Els romans", "Els egipcis", "Els grecs", "Els sumeris de Mesopotàmia"],
+      "correcta": 3,
+      "referencia": "Els sumeris de Mesopotàmia van inventar el primer sistema d'escriptura cap al 3300 aC."
+    },
+    {
+      "id": 5,
+      "tipus": "test",
+      "pregunta": "Com s'organitzava la societat de l'Edat Antiga?",
+      "opcions": ["Tots eren iguals", "En forma de jerarquia", "Sense cap organització", "En grups nòmades"],
+      "correcta": 1,
+      "referencia": "Les societats d'aquest període acostumaven a organitzar-se en forma de jerarquia: uns pocs tenien el poder i les riqueses i controlaven la resta."
+    },
+    {
+      "id": 6,
+      "tipus": "test",
+      "pregunta": "Quines eren algunes de les civilitzacions més importants de l'Edat Antiga?",
+      "opcions": ["Els vikings i els celtes", "Els maies i els asteques", "La sumèria, l'egípcia, la grega i la romana", "Els mongols i els perses"],
+      "correcta": 2,
+      "referencia": "Algunes de les civilitzacions més antigues i importants varen ser: la civilització sumèria de Mesopotàmia, la civilització egípcia de l'Antic Egipte i les civilitzacions del voltant del Mediterrani com la Grega i la Romana."
+    },
+    {
+      "id": 7,
+      "tipus": "test",
+      "pregunta": "On vivien els ibers?",
+      "opcions": ["A la Gàl·lia (França)", "A Grècia", "A la Península Ibèrica, al sud i a l'est", "A Roma"],
+      "correcta": 2,
+      "referencia": "Els ibers vivien en assentaments a la Península Ibèrica, concretament a les zones del sud i de l'est."
+    },
+    {
+      "id": 8,
+      "tipus": "test",
+      "pregunta": "Com s'anomenen els assentaments fortificats dels ibers?",
+      "opcions": ["Fòrum", "Domus", "Oppidum", "Aqüeducte"],
+      "correcta": 2,
+      "referencia": "Els ibers vivien en assentaments fortifricats, anomenats oppidum. Cada poblat era independent i tenia el seu propi oppidum."
+    },
+    {
+      "id": 9,
+      "tipus": "test",
+      "pregunta": "Quines eren les activitats principals dels ibers?",
+      "opcions": ["La construcció de piràmides", "El conreu de cereals i la ramaderia", "La pesca i la caça exclusivament", "El comerç marítim amb Amèrica"],
+      "correcta": 1,
+      "referencia": "Els ibers vivien bàsicament de l'agricultura, a través de la qual conreaven el blat, la vinya i els fruiters; també feien ramaderia domèstica amb animals com cabres, porcs i cavalls."
+    },
+    {
+      "id": 10,
+      "tipus": "test",
+      "pregunta": "Quins objectes fabricaven els ibers amb metall?",
+      "opcions": ["Vaixells i canons", "Eines, armes i monedes", "Piràmides i temples", "Catapultes i torres"],
+      "correcta": 1,
+      "referencia": "La metal·lúrgia del ferro va tenir una gran importància pels ibers, ja que els permetia fer eines per llaurar la terra i armes per anar a la guerra. Amb el pas del temps també van aprendre a crear monedes."
+    },
+    {
+      "id": 11,
+      "tipus": "test",
+      "pregunta": "Quan va ser fundada Roma, segons la llegenda?",
+      "opcions": ["Al 476 aC", "Al 3300 aC", "Al 753 aC", "Al 100 dC"],
+      "correcta": 2,
+      "referencia": "Diu la llegenda que la ciutat de Roma va ser fundada al 753 aC per dos germans bessons anomenats Ròmul i Rem."
+    },
+    {
+      "id": 12,
+      "tipus": "test",
+      "pregunta": "Qui va fundar Roma, segons la llegenda?",
+      "opcions": ["Juli Cèsar i August", "Ròmul i Rem", "Neptú i Júpiter", "Alexandre i Filip"],
+      "correcta": 1,
+      "referencia": "Diu la llegenda que Roma va ser fundada per dos germans bessons, Ròmul i Rem, els quals eren fills d'una lloba que els va alletar."
+    },
+    {
+      "id": 13,
+      "tipus": "test",
+      "pregunta": "Quin era el centre de la ciutat romana?",
+      "opcions": ["L'amfiteatre", "El fòrum", "La domus", "L'aqüeducte"],
+      "correcta": 1,
+      "referencia": "El domini i el poder dels romans es van basar en l'extensió d'una mateixa organització. El fòrum era el centre de la ciutat romana, on hi havia el mercat i la vida pública."
+    },
+    {
+      "id": 14,
+      "tipus": "test",
+      "pregunta": "Quin era el déu principal dels romans?",
+      "opcions": ["Mart", "Neptú", "Júpiter", "Apollo"],
+      "correcta": 2,
+      "referencia": "Júpiter era el pare dels déus i senyor del llamp. Era el déu romà més venerat i el seu nom va ser assimilat pels romans com el del déu Zeus dels grecs."
+    },
+    {
+      "id": 15,
+      "tipus": "test",
+      "pregunta": "Com era la religió dels romans?",
+      "opcions": ["Monoteista (un sol déu)", "Politeista (molts déus)", "No tenien religió", "Adoraven la natura"],
+      "correcta": 1,
+      "referencia": "Els romans eren politeistes: creien en molts déus. Els seus déus eren pràcticament els mateixos que els dels grecs, però amb noms romans."
+    },
+    {
+      "id": 16,
+      "tipus": "test",
+      "pregunta": "Com s'anomena el vestit llarg de les dones riques romanes?",
+      "opcions": ["La toga", "L'estola", "La túnica", "El mantell"],
+      "correcta": 1,
+      "referencia": "Les dones riques i poderoses duien sobre la túnica un llarg vestit blanc, anomenat estola, subjectada a les espatlles amb fíbules i ornat amb una franja daurada anomenada palla."
+    },
+    {
+      "id": 17,
+      "tipus": "test",
+      "pregunta": "Quin material es feia servir per fer les togues dels romans rics?",
+      "opcions": ["Cotó", "Seda", "Llana decorada amb seda", "Lli"],
+      "correcta": 2,
+      "referencia": "La majoria dels romans duien una sola llana ajustada a les cames. Les togues eren únicament de llana, però més tard es van elaborar amb seda i es van decorar amb diversos ornaments."
+    },
+    {
+      "id": 18,
+      "tipus": "test",
+      "pregunta": "Com s'anomenen els recipients de ceràmica que usaven els romans per guardar oli o vi?",
+      "opcions": ["Gerres", "Àmfores", "Plats", "Cànters"],
+      "correcta": 1,
+      "referencia": "Les àmfores eren recipients de ceràmica que els romans feien servir per guardar i transportar productes com l'oli, el vi o el garum."
+    },
+    {
+      "id": 19,
+      "tipus": "test",
+      "pregunta": "Quin era el menjar més important del dia per als romans?",
+      "opcions": ["L'esmorzar", "El dinar", "El sopar (la cena)", "L'aperitiu"],
+      "correcta": 2,
+      "referencia": "El sopar era el menjar més important del dia per als romans. Els rics acostumaven a menjar estirats i el sopar era tot una cerimònia."
+    },
+    {
+      "id": 20,
+      "tipus": "test",
+      "pregunta": "Quin era el vaixell de transport més ràpid dels romans al Mediterrani?",
+      "opcions": ["El vaixell de vapor", "La galera", "El submarí", "La canoa"],
+      "correcta": 1,
+      "referencia": "El vehicle de transport més ràpid i econòmic per a llargues distàncies era la galera: un vaixell remolcat per molts remers que s'utilitzava a tot el Mediterrani."
+    },
+    {
+      "id": 21,
+      "tipus": "test",
+      "pregunta": "Com s'anomenen les xarxes de camins construïdes pels romans?",
+      "opcions": ["Aqüeductes", "Vies o calçades", "Fòrums", "Domus"],
+      "correcta": 1,
+      "referencia": "Els romans necessitaven mantenir ben comunicats els diversos territoris del seu extens imperi, i per això van construir una gran xarxa de carreteres anomenades vies o calçades."
+    },
+    {
+      "id": 22,
+      "tipus": "test",
+      "pregunta": "Quina llengua parlaven els romans?",
+      "opcions": ["El grec", "El castellà", "El llatí", "El català"],
+      "correcta": 2,
+      "referencia": "El llatí era la llengua romana comuna a tot l'Imperi. Algunes de les llengües actuals que provenen del llatí son el català, el castellà i el francès."
+    },
+    {
+      "id": 23,
+      "tipus": "test",
+      "pregunta": "Quin nom romà tenia la ciutat de Barcelona?",
+      "opcions": ["Ilerda", "Lucus", "Barcino", "Còrduba"],
+      "correcta": 2,
+      "referencia": "Roma va fundar diverses ciutats a la península Ibèrica. Barcino era el nom romà de Barcelona, Ilerda el de Lleida, Còrduba el de Còrdova i Lucus el de Lugo."
+    },
+    {
+      "id": 24,
+      "tipus": "test",
+      "pregunta": "Com s'anomena la salsa de peix fermentat que menjaven els romans?",
+      "opcions": ["Ketchup", "Garum", "Salmorejo", "Brou"],
+      "correcta": 1,
+      "referencia": "El garum era una salsa de peix fermentat molt apreciada pels romans, que la feien servir per amanir molts plats. Es guardava en àmfores de ceràmica."
+    },
+    {
+      "id": 25,
+      "tipus": "test",
+      "pregunta": "Qui eren els patricis a la societat romana?",
+      "opcions": ["La classe baixa, els grangers", "Els esclaus", "La classe alta, els ciutadans més rics", "Els soldats de l'exèrcit"],
+      "correcta": 2,
+      "referencia": "Els patricis eren la classe alta de la societat romana: controlaven les millors terres i constituïen la majoria del senat. Els patricis eren els ciutadans més rics."
+    },
+    {
+      "id": 26,
+      "tipus": "test",
+      "pregunta": "Qui eren els plebeus a Roma?",
+      "opcions": ["Els senadors", "La majoria de ciutadans, grangers i artesans", "Els generals de l'exèrcit", "Els sacerdots"],
+      "correcta": 1,
+      "referencia": "La majoria dels ciutadans de Roma eren plebeus: la classe baixa de la societat romana. Molts eren grangers que treballaven en les terres dels patricis. Al principi no podien accedir al senat."
+    },
+    {
+      "id": 27,
+      "tipus": "test",
+      "pregunta": "Qui eren els esclaus a Roma?",
+      "opcions": ["Ciutadans pobres amb drets", "Persones sense drets, tractades com a 'propietats'", "Soldats estrangers", "Comerciants del Mediterrani"],
+      "correcta": 1,
+      "referencia": "Els esclaus no eren considerats ciutadans romans: eren tractats com a 'propietats'. Eren comprats i venuts, i en molts casos eren presoners de guerra."
+    },
+    {
+      "id": 28,
+      "tipus": "test",
+      "pregunta": "Quin espectacle feien els gladiadors als amfiteatres romans?",
+      "opcions": ["Representacions de teatre", "Carreres de cavalls", "Lluites fins a la mort, a vegades contra animals salvatges", "Concerts de música"],
+      "correcta": 2,
+      "referencia": "Els combats de gladiadors es duien a terme en els amfiteatres. En ells, els gladiadors lluitaven entre ells, sovint fins a la mort. Alguns havien de lluitar contra animals salvatges com lleons."
+    },
+    {
+      "id": 29,
+      "tipus": "test",
+      "pregunta": "Per a què servien els aqüeductes romans?",
+      "opcions": ["Per guardar cereals", "Per portar l'aigua a la ciutat", "Per defensar les murallles", "Per navegar els rius"],
+      "correcta": 1,
+      "referencia": "Els aqüeductes eren unes estructures de construcció de gran importància que permetien portar l'aigua des de llocs llunyans fins a la ciutat."
+    },
+    {
+      "id": 30,
+      "tipus": "test",
+      "pregunta": "Quin joc esportiu eren les quadrigues?",
+      "opcions": ["Una lluita de gladiadors", "Una carrera de carros tirats per cavalls", "Un joc de pilota", "Una cursa a peu"],
+      "correcta": 1,
+      "referencia": "Les quadrigues eren carreres de carros tirats per quatre cavalls. Eren un dels espectacles favorits dels romans i se celebraven al circ."
+    },
+    {
+      "id": 31,
+      "tipus": "test",
+      "pregunta": "Com s'anomena la casa luxosa d'un romà ric a la ciutat?",
+      "opcions": ["Villa", "Domus", "Oppidum", "Fòrum"],
+      "correcta": 1,
+      "referencia": "Els romans rics vivien en cases luxoses d'una sola planta o de dues, anomenades domus. Tenien un atrium central on hi havia l'impluvium per recollir l'aigua de la pluja."
+    },
+    {
+      "id": 32,
+      "tipus": "test",
+      "pregunta": "Quin era el menjar habitual dels romans pobres a l'esmorzar?",
+      "opcions": ["Carn i vi", "Pa, formatge i olives", "Peix i fruita", "Gàrum i llegums"],
+      "correcta": 1,
+      "referencia": "L'esmorzar dels romans era molt senzill: normalment menjaven un plat de pa, formatge, olives i de vegades fruita o llegums."
+    },
+    {
+      "id": 33,
+      "tipus": "test",
+      "pregunta": "Quin nom romà tenia la ciutat de Lleida?",
+      "opcions": ["Barcino", "Lucus", "Ilerda", "Còrduba"],
+      "correcta": 2,
+      "referencia": "Ilerda era el nom romà de la ciutat de Lleida, una de les ciutats romanes importants de la Península Ibèrica."
+    },
+    {
+      "id": 34,
+      "tipus": "test",
+      "pregunta": "Quin déu romà era el senyor del mar?",
+      "opcions": ["Júpiter", "Mart", "Neptú", "Vulcà"],
+      "correcta": 2,
+      "referencia": "Neptú era el déu romà del mar. Els déus romans eren pràcticament els mateixos que els dels grecs però amb noms romans (Neptú era Posidó en grec)."
+    },
+    {
+      "id": 35,
+      "tipus": "test",
+      "pregunta": "Quin déu romà era el déu de la guerra?",
+      "opcions": ["Apollo", "Mart", "Mercuri", "Bacus"],
+      "correcta": 1,
+      "referencia": "Mart era el déu romà de la guerra. Els romans eren guerrers molt importants i Mart era un dels déus més respectats."
+    },
+    {
+      "id": 36,
+      "tipus": "test",
+      "pregunta": "Quin era el nom de la deessa de la bellesa, per als romans?",
+      "opcions": ["Juno", "Minerva", "Venus", "Diana"],
+      "correcta": 2,
+      "referencia": "Venus era la deessa de la bellesa per als romans. El seu nom grec era Afrodita, i era molt venerada a Roma."
+    },
+    {
+      "id": 37,
+      "tipus": "test",
+      "pregunta": "Com s'anomena el monument romà que se sol construir per commemorar victòries militars?",
+      "opcions": ["L'amfiteatre", "L'arc del triomf", "La basílica", "El circ"],
+      "correcta": 1,
+      "referencia": "L'arc del triomf era una construcció romana important: un arc artificial que permetia el pas d'una via i servia per commemorar una victòria important. Les batalles guanyades s'hi esculpien."
+    },
+    {
+      "id": 38,
+      "tipus": "test",
+      "pregunta": "Com es deia el període anterior a l'Edat Antiga?",
+      "opcions": ["L'Edat Mitjana", "L'Edat Moderna", "La Prehistòria", "L'Edat Contemporània"],
+      "correcta": 2,
+      "referencia": "L'Edat Antiga és el període de la Història que se situa entre la Prehistòria i l'Edat Mitjana. Comença amb la invenció de l'escriptura i acaba amb la caiguda de l'Imperi Romà."
+    },
+    {
+      "id": 39,
+      "tipus": "test",
+      "pregunta": "Quin animal va alletar, segons la llegenda, els fundadors de Roma?",
+      "opcions": ["Un ós", "Una àguila", "Una lloba", "Un lleó"],
+      "correcta": 2,
+      "referencia": "Diu la llegenda que Ròmul i Rem, els fundadors de Roma, van ser alimentats per una lloba quan eren petits."
+    },
+    {
+      "id": 40,
+      "tipus": "test",
+      "pregunta": "Quin era el sistema de govern de Roma abans de tenir emperadors?",
+      "opcions": ["Una monarquia amb un rei", "Una república amb un senat", "Una dictadura militar", "Una democràcia directa"],
+      "correcta": 1,
+      "referencia": "Roma va ser una república on els ciutadans escollien els seus representants al senat. Després d'una disputa va passar a ser governada per una sola persona: l'emperador."
+    },
+    {
+      "id": 41,
+      "tipus": "buit",
+      "pregunta": "L'Edat Antiga comença aproximadament al _____ aC.",
+      "opcions": ["1000", "476", "3300", "753"],
+      "correcta": 2,
+      "referencia": "L'Edat Antiga va començar aproximadament al 3300 aC, quan els sumeris de Mesopotàmia van inventar el primer sistema d'escriptura."
+    },
+    {
+      "id": 42,
+      "tipus": "buit",
+      "pregunta": "L'Edat Antiga acaba al _____ dC amb la caiguda de l'Imperi Romà d'Occident.",
+      "opcions": ["1000", "753", "3300", "476"],
+      "correcta": 3,
+      "referencia": "L'Edat Antiga va acabar al 476 dC, quan va caure l'Imperi Romà d'Occident."
+    },
+    {
+      "id": 43,
+      "tipus": "buit",
+      "pregunta": "Les societats de l'Edat Antiga s'organitzaven en forma de _____.",
+      "opcions": ["democràcia", "jerarquia", "comunisme", "anarquia"],
+      "correcta": 1,
+      "referencia": "Les societats d'aquest període acostumaven a organitzar-se en forma de jerarquia: uns pocs tenien el poder i les riqueses i controlaven la resta."
+    },
+    {
+      "id": 44,
+      "tipus": "buit",
+      "pregunta": "Els assentaments fortificats dels ibers s'anomenen _____.",
+      "opcions": ["fòrum", "domus", "oppidum", "villa"],
+      "correcta": 2,
+      "referencia": "Cada poblat iber era independent i tenia el seu propi assentament fortificat, anomenat oppidum. Els oppida tenien gruixudes muralles i torres de vigilància."
+    },
+    {
+      "id": 45,
+      "tipus": "buit",
+      "pregunta": "El primer sistema d'escriptura va ser inventat pels _____ de Mesopotàmia.",
+      "opcions": ["romans", "egipcis", "ibers", "sumeris"],
+      "correcta": 3,
+      "referencia": "De manera general, es considera que l'Edat Antiga va començar cap al 3300 aC, amb la invenció del primer sistema d'escriptura per part dels sumeris de Mesopotàmia."
+    },
+    {
+      "id": 46,
+      "tipus": "buit",
+      "pregunta": "El centre de la ciutat romana s'anomenava _____.",
+      "opcions": ["amfiteatre", "domus", "fòrum", "aqüeducte"],
+      "correcta": 2,
+      "referencia": "El fòrum era el centre de la ciutat romana, on hi havia la vida pública, el mercat i els edificis principals."
+    },
+    {
+      "id": 47,
+      "tipus": "buit",
+      "pregunta": "El déu principal dels romans era _____, el pare dels déus i senyor del llamp.",
+      "opcions": ["Mart", "Neptú", "Júpiter", "Apollo"],
+      "correcta": 2,
+      "referencia": "Júpiter era el pare dels déus i senyor del llamp. Era el déu romà més venerat."
+    },
+    {
+      "id": 48,
+      "tipus": "buit",
+      "pregunta": "El vestit llarg de les dones riques romanes s'anomenava _____.",
+      "opcions": ["toga", "estola", "túnica", "palla"],
+      "correcta": 1,
+      "referencia": "Les dones riques duien l'estola: un vestit llarg blanc subjectat per fíbules, ornat amb una franja daurada anomenada palla."
+    },
+    {
+      "id": 49,
+      "tipus": "buit",
+      "pregunta": "Els recipients de ceràmica que els romans feien servir per guardar oli o vi s'anomenen _____.",
+      "opcions": ["gerres", "àmfores", "plats", "cànters"],
+      "correcta": 1,
+      "referencia": "Les àmfores eren recipients de ceràmica que els romans feien servir per transportar i guardar productes com l'oli, el vi o el garum."
+    },
+    {
+      "id": 50,
+      "tipus": "buit",
+      "pregunta": "La salsa de peix fermentat que els romans feien servir per amanir els plats s'anomenava _____.",
+      "opcions": ["ketchup", "vinagre", "garum", "mel"],
+      "correcta": 2,
+      "referencia": "El garum era una salsa de peix fermentat molt apreciada pels romans. Es guardava en àmfores i es feia servir per amanir molts plats."
+    },
+    {
+      "id": 51,
+      "tipus": "buit",
+      "pregunta": "La llengua que parlaven els romans i que s'estengué per tot l'Imperi era el _____.",
+      "opcions": ["grec", "castellà", "llatí", "català"],
+      "correcta": 2,
+      "referencia": "El llatí era la llengua romana que es va estendre per totes les terres de l'Imperi. Del llatí provenen idiomes actuals com el català, el castellà i el francès."
+    },
+    {
+      "id": 52,
+      "tipus": "buit",
+      "pregunta": "El nom romà de Barcelona era _____.",
+      "opcions": ["Ilerda", "Lucus", "Còrduba", "Barcino"],
+      "correcta": 3,
+      "referencia": "Barcino era el nom romà de Barcelona. Roma va fundar i romanitzar moltes ciutats de la Península Ibèrica."
+    },
+    {
+      "id": 53,
+      "tipus": "buit",
+      "pregunta": "Les cases de camp luxoses dels romans rics s'anomenen vil·les o _____ romanes.",
+      "opcions": ["domus", "oppida", "villas", "fòrums"],
+      "correcta": 2,
+      "referencia": "Les vil·les romanes eren residències agrícoles al camp de les que disposaven els romans rics. Eren grans complexos amb dependències per a diverses activitats."
+    },
+    {
+      "id": 54,
+      "tipus": "buit",
+      "pregunta": "La classe alta de la societat romana, que controlava les terres i el senat, s'anomenava els _____.",
+      "opcions": ["plebeus", "esclaus", "patricis", "gladiadors"],
+      "correcta": 2,
+      "referencia": "Els patricis eren la classe alta de la societat romana: controlaven les millors terres i constituïen la majoria del senat. Eren els ciutadans amb més poder i riqueses."
+    },
+    {
+      "id": 55,
+      "tipus": "buit",
+      "pregunta": "Segons la llegenda, Roma va ser fundada l'any _____ aC per Ròmul i Rem.",
+      "opcions": ["476", "3300", "1492", "753"],
+      "correcta": 3,
+      "referencia": "Diu la llegenda que la ciutat de Roma va ser fundada al 753 aC per dos germans bessons: Ròmul i Rem."
+    }
+  ]
+}
